@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\data\\migrations\\20250818231818_intialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:data\\migrations\\20250818231818_intialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\humourlesswebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:humourlesswebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|c:\\users\\nidhi\\onedrive\\desktop\\.net projects\\humourlesswebapp\\humourlesswebapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{61C029B7-00E5-409D-BD33-061B6BF56C36}|HumourlessWebApp.csproj|solutionrelative:humourlesswebapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250818231818_intialsetup.cs",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Data\\Migrations\\20250818231818_intialsetup.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250818231818_intialsetup.cs",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Data\\Migrations\\20250818231818_intialsetup.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250818231818_intialsetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T23:18:18.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JokesController.cs",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Controllers\\JokesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\JokesController.cs",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Controllers\\JokesController.cs",
+              "RelativeToolTip": "Controllers\\JokesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T23:14:16.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HumourlessWebApp.csproj",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\HumourlessWebApp.csproj",
+              "RelativeDocumentMoniker": "HumourlessWebApp.csproj",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\HumourlessWebApp.csproj",
+              "RelativeToolTip": "HumourlessWebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T22:58:13.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HumourlessWebApp",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\HumourlessWebApp.csproj",
+              "RelativeDocumentMoniker": "HumourlessWebApp.csproj",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\HumourlessWebApp.csproj",
+              "RelativeToolTip": "HumourlessWebApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T22:58:17.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Joke.cs",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Models\\Joke.cs",
+              "RelativeDocumentMoniker": "Models\\Joke.cs",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Models\\Joke.cs",
+              "RelativeToolTip": "Models\\Joke.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T22:44:25.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T22:09:45.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\nidhi\\OneDrive\\Desktop\\.net projects\\HumourlessWebApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T21:55:44.962Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
